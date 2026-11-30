@@ -22,7 +22,7 @@
     "@nuxt/kit": "4.7.0",
     "@takumi-rs/core": "^2.22.1",
     "@vercel/analytics": "2.0.1",
-    "@vercel/speed-insights": "2.1.0",
+    "@vercel/speed-insights": "2.1.1",
     "better-sqlite3": "13.2.0",
     "hookable": "^6.1.2",
     "nuxt": "4.7.0",
