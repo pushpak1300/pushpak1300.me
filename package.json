@@ -16,7 +16,7 @@
     "@iconify-json/simple-icons": "^1.2.104",
     "@nuxt/content": "3.17.0",
     "@nuxt/eslint-plugin": "^1.17.0",
-    "@nuxt/fonts": "^1.2.1",
+    "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.3",
     "@nuxt/image": "2.2.1",
     "@nuxt/kit": "4.7.0",
