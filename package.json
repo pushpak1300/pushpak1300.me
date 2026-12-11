@@ -13,7 +13,7 @@
     "format": "vp fmt"
   },
   "dependencies": {
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/content": "3.17.0",
     "@nuxt/eslint-plugin": "^1.17.0",
     "@nuxt/fonts": "^1.2.2",
