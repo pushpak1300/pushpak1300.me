@@ -20,7 +20,7 @@
     "@nuxt/icon": "^2.6.5",
     "@nuxt/image": "2.2.1",
     "@nuxt/kit": "4.7.1",
-    "@takumi-rs/core": "^2.22.1",
+    "@takumi-rs/core": "^2.23.1",
     "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "2.1.1",
     "better-sqlite3": "13.2.0",
