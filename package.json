@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@iconify-json/simple-icons": "^1.2.107",
-    "@nuxt/content": "3.17.0",
+    "@nuxt/content": "3.17.1",
     "@nuxt/eslint-plugin": "^1.17.0",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
